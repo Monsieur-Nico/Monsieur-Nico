@@ -771,6 +771,18 @@ function contributionsFeed(days, current, now) {
   };
 }
 
+// The numbers behind the rhythm, languages, activity and streak cards, for the
+// same site. `share` is a 0-1 fraction; the site formats its own percentages.
+function latelyFeed({ rhythm, langs, activity, streak }, now) {
+  return {
+    updated: now.toISOString(),
+    rhythm,
+    languages: langs.map(({ name, share }) => ({ name, share })),
+    activity,
+    streak,
+  };
+}
+
 function setAlt(readme, file, alt) {
   const escaped = file.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const pattern = new RegExp(`(<img src="assets/${escaped}" alt=")[^"]*(")`);
@@ -781,7 +793,8 @@ function setAlt(readme, file, alt) {
 if (require.main === module) {
   const now = new Date();
   const thisYear = now.getUTCFullYear();
-  const { days, recent, rhythm, langs, activity, streak } = collectStats(now);
+  const stats = collectStats(now);
+  const { days, recent, rhythm, langs, activity, streak } = stats;
 
   const statsPath = path.join(ASSETS, "stats.json");
   const previous = fs.existsSync(statsPath) ? JSON.parse(fs.readFileSync(statsPath, "utf8")) : null;
@@ -807,6 +820,7 @@ if (require.main === module) {
   fs.writeFileSync(statsPath, `${JSON.stringify(totals, null, 2)}\n`);
   const feed = contributionsFeed(days, streak.current, now);
   fs.writeFileSync(path.join(ASSETS, "contributions.json"), `${JSON.stringify(feed)}\n`);
+  fs.writeFileSync(path.join(ASSETS, "lately.json"), `${JSON.stringify(latelyFeed(stats, now))}\n`);
   console.log(cards.map(([file]) => file).join(", "));
 }
 
@@ -833,4 +847,5 @@ module.exports = {
   recentRepos,
   renderRecentSvg,
   contributionsFeed,
+  latelyFeed,
 };
