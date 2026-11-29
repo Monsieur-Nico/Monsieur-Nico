@@ -23,6 +23,7 @@ const {
   recentRepos,
   renderRecentSvg,
   contributionsFeed,
+  latelyFeed,
 } = require("./update-cards");
 
 const repo = (langs) => ({
@@ -421,4 +422,42 @@ test("contributionsFeed reports no streak as nulls and keeps short histories who
 
   assert.deepEqual(feed.streak, { start: null, end: null });
   assert.deepEqual(feed.days, days(0, 2, 0));
+});
+
+const stats = {
+  rhythm: { hours: Array.from({ length: 24 }, (_, h) => h), weekdays: [5, 9, 4, 4, 3, 2, 1] },
+  langs: [
+    { name: "TypeScript", share: 0.75, pct: "75.0%" },
+    { name: "CSS", share: 0.25, pct: "25.0%" },
+  ],
+  activity,
+  streak: {
+    contributions: 4200,
+    firstYear: 2019,
+    current: { length: 4, start: "2026-11-20", end: "2026-11-23" },
+    longest: { length: 12, start: "2026-02-01", end: "2026-02-12" },
+  },
+};
+
+test("latelyFeed carries every number behind the rhythm, languages, activity and streak cards", () => {
+  const feed = latelyFeed(stats, new Date("2026-11-24T05:15:00Z"));
+
+  assert.deepEqual(feed, {
+    updated: "2026-11-24T05:15:00.000Z",
+    rhythm: stats.rhythm,
+    languages: [
+      { name: "TypeScript", share: 0.75 },
+      { name: "CSS", share: 0.25 },
+    ],
+    activity,
+    streak: stats.streak,
+  });
+});
+
+test("latelyFeed reports no streak as nulls", () => {
+  const streak = { contributions: 0, firstYear: 2026, current: NO_STREAK_FOR_TEST, longest: NO_STREAK_FOR_TEST };
+  const feed = latelyFeed({ ...stats, streak }, new Date("2026-11-04T00:00:00Z"));
+
+  assert.deepEqual(feed.streak.current, { length: 0, start: null, end: null });
+  assert.deepEqual(feed.streak.longest, { length: 0, start: null, end: null });
 });
