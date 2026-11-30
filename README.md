@@ -39,7 +39,7 @@ I started out building a Discord bot that grew to 2.7M+ users, which pulled me d
   <a href="https://github.com/Monsieur-Nico/Self-Education-in-Computer-Science"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-self-education-light.svg"><img src="assets/card-self-education.svg" alt="Self-Education in Computer Science, open source: a low-cost, self-paced program to learn computer science course by course. View on GitHub." width="49%" /></picture></a>
 </p>
 
-<p align="center"><a href="https://github.com/Monsieur-Nico?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/recent-light.svg"><img src="assets/recent.svg" alt="Recently updated public repos: textConvert (Nov 23), how-i-made (Nov 16), textconvert-refcheck (Oct 30)" width="100%" /></picture></a></p>
+<p align="center"><a href="https://github.com/Monsieur-Nico?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/recent-light.svg"><img src="assets/recent.svg" alt="Recently updated public repos: textConvert (Nov 30), how-i-made (Nov 16), textconvert-refcheck (Oct 30)" width="100%" /></picture></a></p>
 
 <p align="center">More on my <a href="https://www.nicoscript.com/#projects">portfolio</a> →</p>
 
@@ -57,7 +57,7 @@ I started out building a Discord bot that grew to 2.7M+ users, which pulled me d
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/white/bar-chart.svg"><img src="assets/icons/black/bar-chart.svg" width="22" height="22" align="absmiddle" alt="" /></picture>&nbsp; GitHub Stats
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg"><img src="assets/streak.svg" alt="GitHub contribution streak: 5,868 contributions since 2020, current streak 91 days (Aug 31 – Nov 29), longest streak 91 days (Aug 31 – Nov 29)" width="100%" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg"><img src="assets/streak.svg" alt="GitHub contribution streak: 5,869 contributions since 2020, current streak 92 days (Aug 31 – Nov 30), longest streak 92 days (Aug 31 – Nov 30)" width="100%" /></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline.svg" alt="Contribution skyline, one building per day over the last 12 months. Best day: 155 contributions on Sep 8" width="100%" /></picture></p>
 
@@ -65,7 +65,7 @@ I started out building a Discord bot that grew to 2.7M+ users, which pulled me d
 <summary><b>More GitHub stats</b>: 12-month activity, when I code, rank and languages</summary>
 <br />
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions.svg" alt="Contribution activity over the last 12 months: 3,919 contributions, best week 569" width="100%" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions.svg" alt="Contribution activity over the last 12 months: 3,920 contributions, best week 576" width="100%" /></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/rhythm-light.svg"><img src="assets/rhythm.svg" alt="When I code, from 2,622 commits over the last 12 months: Evening coder, peaks at 6 PM · busiest on Saturdays" width="100%" /></picture></p>
 
