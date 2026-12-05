@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="When I code, from 2,706 commits over the last 12 months: Evening coder, peaks at 6 PM · busiest on Saturdays">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="When I code, from 2,734 commits over the last 12 months: Evening coder, peaks at 6 PM · busiest on Saturdays">
   <title>When I code</title>
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
@@ -87,13 +87,13 @@
   <line class="hour" style="animation-delay:830ms" x1="189.3" y1="243.0" x2="175.2" y2="261.4" stroke="#909090" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:875ms" x1="183.0" y1="236.7" x2="163.4" y2="251.7" stroke="#939393" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:920ms" x1="178.6" y1="229.0" x2="150.9" y2="240.5" stroke="#9E9E9E" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:965ms" x1="176.3" y1="220.4" x2="142.3" y2="224.9" stroke="#A8A8A8" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:965ms" x1="176.3" y1="220.4" x2="141.7" y2="225.0" stroke="#A9A9A9" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:1010ms" x1="176.3" y1="211.6" x2="124.7" y2="204.8" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:1055ms" x1="178.6" y1="203.0" x2="131.6" y2="183.5" stroke="#CBCBCB" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:1100ms" x1="183.0" y1="195.3" x2="150.8" y2="170.5" stroke="#B5B5B5" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:1145ms" x1="189.3" y1="189.0" x2="164.5" y2="156.8" stroke="#B5B5B5" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:1190ms" x1="197.0" y1="184.6" x2="183.3" y2="151.6" stroke="#ABABAB" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:1235ms" x1="205.6" y1="182.3" x2="200.6" y2="144.8" stroke="#AFAFAF" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:1145ms" x1="189.3" y1="189.0" x2="163.3" y2="155.1" stroke="#B9B9B9" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:1190ms" x1="197.0" y1="184.6" x2="181.5" y2="147.3" stroke="#B4B4B4" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:1235ms" x1="205.6" y1="182.3" x2="200.5" y2="144.0" stroke="#B1B1B1" stroke-width="8" stroke-linecap="round"/>
   <g class="fade" style="animation-delay:1600ms"><g class="hand"><line x1="210" y1="186" x2="210" y2="126" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/><circle cx="210" cy="126" r="3.5" fill="#FFFFFF"/></g></g>
   <text x="210.0" y="117.0" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8E8E8E">12 AM</text>
   <text x="313.0" y="220.0" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#8E8E8E">6 AM</text>
@@ -115,8 +115,8 @@
   <rect class="day" style="animation-delay:570ms" x="784.0" y="228.8" width="54" height="63.2" rx="8" fill="url(#bar)"/>
   <text class="fade" style="animation-delay:1170ms" x="811.0" y="218.8" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#D1D1D1">228</text>
   <text x="811.0" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#8E8E8E">Thu</text>
-  <rect class="day" style="animation-delay:660ms" x="887.1" y="171.1" width="54" height="120.9" rx="8" fill="url(#bar)"/>
-  <text class="fade" style="animation-delay:1260ms" x="914.1" y="161.1" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#D1D1D1">436</text>
+  <rect class="day" style="animation-delay:660ms" x="887.1" y="163.4" width="54" height="128.6" rx="8" fill="url(#bar)"/>
+  <text class="fade" style="animation-delay:1260ms" x="914.1" y="153.4" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#D1D1D1">464</text>
   <text x="914.1" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#8E8E8E">Fri</text>
   <g class="fade" style="animation-delay:1600ms"><rect class="glow" x="990.3" y="157.0" width="54" height="135.0" rx="8" fill="#FFFFFF" filter="url(#soft)"/></g>
   <rect class="day" style="animation-delay:750ms" x="990.3" y="157.0" width="54" height="135.0" rx="8" fill="#FFFFFF"/>
