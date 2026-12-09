@@ -15,6 +15,8 @@ test("buildCards draws every static README card", () => {
     "btn-email.svg",
     "btn-linkedin.svg",
     "btn-portfolio.svg",
+    "btn-tiktok.svg",
+    "btn-youtube.svg",
     "card-audience.svg",
     "card-nicoscript-sites.svg",
     "card-principles.svg",
@@ -27,6 +29,11 @@ test("buildCards draws every static README card", () => {
     "stack.svg",
     "stats.svg",
   ]);
+});
+
+test("the README's buttons link the YouTube and TikTok channels", () => {
+  assert.match(readme, /<a href="https:\/\/www\.youtube\.com\/@thenicoscript">.*src="assets\/btn-youtube\.svg"/);
+  assert.match(readme, /<a href="https:\/\/www\.tiktok\.com\/@nicoscript">.*src="assets\/btn-tiktok\.svg"/);
 });
 
 test("the README shows every generated card", () => {

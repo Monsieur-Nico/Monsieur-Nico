@@ -18,6 +18,16 @@
       "icon": "linkedin"
     },
     {
+      "file": "btn-youtube.svg",
+      "label": "YouTube",
+      "icon": "youtube"
+    },
+    {
+      "file": "btn-tiktok.svg",
+      "label": "TikTok",
+      "icon": "tiktok"
+    },
+    {
       "file": "btn-email.svg",
       "label": "Email me",
       "icon": "mail"
