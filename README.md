@@ -7,6 +7,10 @@
   &nbsp;
   <a href="https://www.linkedin.com/in/monsieur-nico/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin.svg" alt="Connect with me on LinkedIn" height="46" /></picture></a>
   &nbsp;
+  <a href="https://www.youtube.com/@thenicoscript"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-youtube-light.svg"><img src="assets/btn-youtube.svg" alt="Watch on YouTube" height="46" /></picture></a>
+  &nbsp;
+  <a href="https://www.tiktok.com/@nicoscript"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-tiktok-light.svg"><img src="assets/btn-tiktok.svg" alt="Follow on TikTok" height="46" /></picture></a>
+  &nbsp;
   <a href="mailto:info@nicoscript.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"><img src="assets/btn-email.svg" alt="Send me an email" height="46" /></picture></a>
 </p>
 
