@@ -43,7 +43,7 @@ I started out building a Discord bot that grew to 2.7M+ users, which pulled me d
   <a href="https://github.com/Monsieur-Nico/Self-Education-in-Computer-Science"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-self-education-light.svg"><img src="assets/card-self-education.svg" alt="Self-Education in Computer Science, open source: a low-cost, self-paced program to learn computer science course by course. View on GitHub." width="49%" /></picture></a>
 </p>
 
-<p align="center"><a href="https://github.com/Monsieur-Nico?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/recent-light.svg"><img src="assets/recent.svg" alt="Recently updated public repos: textConvert (Dec 7), how-i-made (Nov 16), textconvert-refcheck (Oct 30)" width="100%" /></picture></a></p>
+<p align="center"><a href="https://github.com/Monsieur-Nico?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/recent-light.svg"><img src="assets/recent.svg" alt="Recently updated public repos: how-i-made (Dec 10), textConvert (Dec 7), textconvert-refcheck (Oct 30)" width="100%" /></picture></a></p>
 
 <p align="center">More on my <a href="https://www.nicoscript.com/#projects">portfolio</a> →</p>
 
@@ -61,7 +61,7 @@ I started out building a Discord bot that grew to 2.7M+ users, which pulled me d
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/white/bar-chart.svg"><img src="assets/icons/black/bar-chart.svg" width="22" height="22" align="absmiddle" alt="" /></picture>&nbsp; GitHub Stats
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg"><img src="assets/streak.svg" alt="GitHub contribution streak: 6,264 contributions since 2020, current streak 100 days (Aug 31 – Dec 8), longest streak 100 days (Aug 31 – Dec 8)" width="100%" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg"><img src="assets/streak.svg" alt="GitHub contribution streak: 6,460 contributions since 2020, current streak 102 days (Aug 31 – Dec 10), longest streak 102 days (Aug 31 – Dec 10)" width="100%" /></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.svg"><img src="assets/skyline.svg" alt="Contribution skyline, one building per day over the last 12 months. Best day: 155 contributions on Sep 8" width="100%" /></picture></p>
 
@@ -69,13 +69,13 @@ I started out building a Discord bot that grew to 2.7M+ users, which pulled me d
 <summary><b>More GitHub stats</b>: 12-month activity, when I code, rank and languages</summary>
 <br />
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions.svg" alt="Contribution activity over the last 12 months: 4,314 contributions, best week 640" width="100%" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions.svg" alt="Contribution activity over the last 12 months: 4,510 contributions, best week 565" width="100%" /></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/rhythm-light.svg"><img src="assets/rhythm.svg" alt="When I code, from 2,848 commits over the last 12 months: Night owl, peaks at 1 AM · busiest on Saturdays" width="100%" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/rhythm-light.svg"><img src="assets/rhythm.svg" alt="When I code, from 2,979 commits over the last 12 months: Night owl, peaks at 1 AM · busiest on Saturdays" width="100%" /></picture></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/github-activity-light.svg"><img src="assets/github-activity.svg" alt="GitHub activity, all time: 4,700 commits, 653 pull requests, 794 issues, 30 code reviews, 5 stars earned, 68 repositories. Rank A-, top 35%" width="49%" /></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg"><img src="assets/languages.svg" alt="Most used languages: TypeScript 58.6%, JavaScript 18.7%, Python 9.6%, HTML 4.1%, PLpgSQL 3.8%, CSS 2.1%, Lua 2.0%, Shell 1.1%" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/github-activity-light.svg"><img src="assets/github-activity.svg" alt="GitHub activity, all time: 4,831 commits, 700 pull requests, 812 issues, 30 code reviews, 5 stars earned, 68 repositories. Rank A-, top 35%" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg"><img src="assets/languages.svg" alt="Most used languages: TypeScript 57.9%, JavaScript 19.0%, Python 9.4%, HTML 4.7%, PLpgSQL 3.7%, CSS 2.2%, Lua 1.9%, Shell 1.1%" width="49%" /></picture>
 </p>
 
 </details>
