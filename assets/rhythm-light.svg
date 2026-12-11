@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="When I code, from 2,979 commits over the last 12 months: Night owl, peaks at 1 AM · busiest on Saturdays">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="When I code, from 3,103 commits over the last 12 months: Night owl, peaks at 1 AM · busiest on Fridays">
   <title>When I code</title>
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
@@ -66,30 +66,30 @@
   <text x="90" y="68" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#595959">LAST 12 MONTHS · LOCAL TIME</text>
   <line x1="28" x2="1172" y1="92" y2="92" stroke="#1A1A1A" stroke-opacity="0.08"/>
   <text class="rise" x="1172" y="56" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="url(#num)">Night owl</text>
-  <text class="rise" style="animation-delay:120ms" x="1172" y="75" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#595959">peaks at 1 AM · busiest on Saturdays</text>
+  <text class="rise" style="animation-delay:120ms" x="1172" y="75" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#595959">peaks at 1 AM · busiest on Fridays</text>
   <text x="28" y="124" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#595959">BY HOUR</text>
   <circle cx="210" cy="216" r="30" fill="none" stroke="#1A1A1A" stroke-opacity="0.06"/>
   <circle cx="210" cy="216" r="86" fill="none" stroke="#1A1A1A" stroke-opacity="0.06" stroke-dasharray="3 5"/>
   <line class="hour" style="animation-delay:200ms" x1="214.4" y1="182.3" x2="219.8" y2="141.8" stroke="#3E3E3E" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:245ms" x1="223.0" y1="184.6" x2="242.9" y2="136.5" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:290ms" x1="230.7" y1="189.0" x2="256.9" y2="154.8" stroke="#3C3C3C" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:335ms" x1="237.0" y1="195.3" x2="254.9" y2="181.6" stroke="#585858" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:380ms" x1="241.4" y1="203.0" x2="261.3" y2="194.7" stroke="#5B5B5B" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:425ms" x1="243.7" y1="211.6" x2="261.1" y2="209.3" stroke="#6B6B6B" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:470ms" x1="243.7" y1="220.4" x2="265.6" y2="223.3" stroke="#595959" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:290ms" x1="230.7" y1="189.0" x2="257.5" y2="154.1" stroke="#3B3B3B" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:335ms" x1="237.0" y1="195.3" x2="260.4" y2="177.4" stroke="#4C4C4C" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:380ms" x1="241.4" y1="203.0" x2="262.2" y2="194.4" stroke="#585858" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:425ms" x1="243.7" y1="211.6" x2="262.9" y2="209.0" stroke="#646464" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:470ms" x1="243.7" y1="220.4" x2="268.3" y2="223.7" stroke="#555555" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:515ms" x1="241.4" y1="229.0" x2="258.6" y2="236.1" stroke="#676767" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:560ms" x1="237.0" y1="236.7" x2="253.9" y2="249.7" stroke="#5D5D5D" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:605ms" x1="230.7" y1="243.0" x2="249.7" y2="267.7" stroke="#484848" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:650ms" x1="223.0" y1="247.4" x2="231.8" y2="268.7" stroke="#575757" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:695ms" x1="214.4" y1="249.7" x2="218.0" y2="277.0" stroke="#4F4F4F" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:740ms" x1="205.6" y1="249.7" x2="202.2" y2="275.5" stroke="#525252" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:785ms" x1="197.0" y1="247.4" x2="188.0" y2="269.1" stroke="#565656" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:695ms" x1="214.4" y1="249.7" x2="218.2" y2="278.4" stroke="#4C4C4C" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:740ms" x1="205.6" y1="249.7" x2="202.1" y2="276.0" stroke="#515151" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:785ms" x1="197.0" y1="247.4" x2="187.5" y2="270.3" stroke="#555555" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:830ms" x1="189.3" y1="243.0" x2="175.7" y2="260.7" stroke="#595959" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:875ms" x1="183.0" y1="236.7" x2="166.3" y2="249.5" stroke="#5D5D5D" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:920ms" x1="178.6" y1="229.0" x2="155.0" y2="238.8" stroke="#535353" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:965ms" x1="176.3" y1="220.4" x2="144.9" y2="224.6" stroke="#484848" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:1010ms" x1="176.3" y1="211.6" x2="129.9" y2="205.5" stroke="#383838" stroke-width="8" stroke-linecap="round"/>
-  <line class="hour" style="animation-delay:1055ms" x1="178.6" y1="203.0" x2="136.3" y2="185.5" stroke="#393939" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:875ms" x1="183.0" y1="236.7" x2="163.6" y2="251.6" stroke="#555555" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:920ms" x1="178.6" y1="229.0" x2="153.0" y2="239.6" stroke="#4E4E4E" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:965ms" x1="176.3" y1="220.4" x2="140.9" y2="225.1" stroke="#444444" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:1010ms" x1="176.3" y1="211.6" x2="126.5" y2="205.0" stroke="#353535" stroke-width="8" stroke-linecap="round"/>
+  <line class="hour" style="animation-delay:1055ms" x1="178.6" y1="203.0" x2="135.4" y2="185.1" stroke="#383838" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:1100ms" x1="183.0" y1="195.3" x2="151.6" y2="171.2" stroke="#3F3F3F" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:1145ms" x1="189.3" y1="189.0" x2="164.4" y2="156.6" stroke="#3E3E3E" stroke-width="8" stroke-linecap="round"/>
   <line class="hour" style="animation-delay:1190ms" x1="197.0" y1="184.6" x2="183.1" y2="151.0" stroke="#434343" stroke-width="8" stroke-linecap="round"/>
@@ -103,26 +103,26 @@
   <line x1="410" x2="410" y1="112" y2="318" stroke="#1A1A1A" stroke-opacity="0.08"/>
   <text x="450" y="124" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#595959">BY WEEKDAY</text>
   <line x1="450" x2="1172" y1="292" y2="292" stroke="#1A1A1A" stroke-opacity="0.14"/>
-  <rect class="day" style="animation-delay:300ms" x="474.6" y="172.4" width="54" height="119.6" rx="8" fill="url(#bar)"/>
-  <text class="fade" style="animation-delay:900ms" x="501.6" y="162.4" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">435</text>
+  <rect class="day" style="animation-delay:300ms" x="474.6" y="192.1" width="54" height="99.9" rx="8" fill="url(#bar)"/>
+  <text class="fade" style="animation-delay:900ms" x="501.6" y="182.1" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">435</text>
   <text x="501.6" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#595959">Mon</text>
-  <rect class="day" style="animation-delay:390ms" x="577.7" y="195.2" width="54" height="96.8" rx="8" fill="url(#bar)"/>
-  <text class="fade" style="animation-delay:990ms" x="604.7" y="185.2" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">352</text>
+  <rect class="day" style="animation-delay:390ms" x="577.7" y="211.2" width="54" height="80.8" rx="8" fill="url(#bar)"/>
+  <text class="fade" style="animation-delay:990ms" x="604.7" y="201.2" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">352</text>
   <text x="604.7" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#595959">Tue</text>
-  <rect class="day" style="animation-delay:480ms" x="680.9" y="163.6" width="54" height="128.4" rx="8" fill="url(#bar)"/>
-  <text class="fade" style="animation-delay:1080ms" x="707.9" y="153.6" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">467</text>
+  <rect class="day" style="animation-delay:480ms" x="680.9" y="184.8" width="54" height="107.2" rx="8" fill="url(#bar)"/>
+  <text class="fade" style="animation-delay:1080ms" x="707.9" y="174.8" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">467</text>
   <text x="707.9" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#595959">Wed</text>
-  <rect class="day" style="animation-delay:570ms" x="784.0" y="200.7" width="54" height="91.3" rx="8" fill="url(#bar)"/>
-  <text class="fade" style="animation-delay:1170ms" x="811.0" y="190.7" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">332</text>
+  <rect class="day" style="animation-delay:570ms" x="784.0" y="215.3" width="54" height="76.7" rx="8" fill="url(#bar)"/>
+  <text class="fade" style="animation-delay:1170ms" x="811.0" y="205.3" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">334</text>
   <text x="811.0" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#595959">Thu</text>
-  <rect class="day" style="animation-delay:660ms" x="887.1" y="163.9" width="54" height="128.1" rx="8" fill="url(#bar)"/>
-  <text class="fade" style="animation-delay:1260ms" x="914.1" y="153.9" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">466</text>
+  <g class="fade" style="animation-delay:1600ms"><rect class="glow" x="887.1" y="157.0" width="54" height="135.0" rx="8" fill="#1A1A1A" filter="url(#soft)"/></g>
+  <rect class="day" style="animation-delay:660ms" x="887.1" y="157.0" width="54" height="135.0" rx="8" fill="#1A1A1A"/>
+  <text class="fade" style="animation-delay:1260ms" x="914.1" y="147.0" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">588</text>
   <text x="914.1" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#595959">Fri</text>
-  <g class="fade" style="animation-delay:1600ms"><rect class="glow" x="990.3" y="157.0" width="54" height="135.0" rx="8" fill="#1A1A1A" filter="url(#soft)"/></g>
-  <rect class="day" style="animation-delay:750ms" x="990.3" y="157.0" width="54" height="135.0" rx="8" fill="#1A1A1A"/>
-  <text class="fade" style="animation-delay:1350ms" x="1017.3" y="147.0" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">491</text>
+  <rect class="day" style="animation-delay:750ms" x="990.3" y="179.3" width="54" height="112.7" rx="8" fill="url(#bar)"/>
+  <text class="fade" style="animation-delay:1350ms" x="1017.3" y="169.3" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">491</text>
   <text x="1017.3" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#595959">Sat</text>
-  <rect class="day" style="animation-delay:840ms" x="1093.4" y="172.1" width="54" height="119.9" rx="8" fill="url(#bar)"/>
-  <text class="fade" style="animation-delay:1440ms" x="1120.4" y="162.1" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">436</text>
+  <rect class="day" style="animation-delay:840ms" x="1093.4" y="191.9" width="54" height="100.1" rx="8" fill="url(#bar)"/>
+  <text class="fade" style="animation-delay:1440ms" x="1120.4" y="181.9" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#313131">436</text>
   <text x="1120.4" y="316" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" fill="#595959">Sun</text>
 </svg>
