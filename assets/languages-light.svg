@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 590 274" width="590" height="274" role="img" aria-label="Most used languages: TypeScript 56.3%, JavaScript 21.2%, Python 9.1%, HTML 4.7%, PLpgSQL 3.6%, CSS 2.3%, Lua 1.8%, Shell 1.1%">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 590 274" width="590" height="274" role="img" aria-label="Most used languages: TypeScript 56.2%, JavaScript 21.2%, Python 9.0%, HTML 4.8%, PLpgSQL 3.6%, CSS 2.3%, Lua 1.8%, Shell 1.1%">
   <title>Most used languages</title>
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
@@ -61,17 +61,17 @@
   <text x="90" y="49" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#1A1A1A">Most used languages</text>
   <text x="90" y="68" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#595959">BY CODE SIZE</text>
   <line x1="28" x2="562" y1="92" y2="92" stroke="#1A1A1A" stroke-opacity="0.08"/>
-  <path class="segment" style="animation-delay:150ms" d="M125.75 112.02 A70 70 0 1 1 98.75 247.29 L106.43 228.81 A50 50 0 1 0 125.75 132.03 Z" fill="#1A1A1A"/>
-  <path class="segment" style="animation-delay:290ms" d="M95.52 245.94 A70 70 0 0 1 54.57 173.07 L74.35 176.11 A50 50 0 0 0 103.20 227.47 Z" fill="#252525"/>
-  <path class="segment" style="animation-delay:430ms" d="M55.11 169.61 A70 70 0 0 1 70.33 137.06 L85.34 150.29 A50 50 0 0 0 74.88 172.66 Z" fill="#313131"/>
-  <path class="segment" style="animation-delay:570ms" d="M72.64 134.44 A70 70 0 0 1 85.83 123.32 L96.32 140.36 A50 50 0 0 0 87.66 147.66 Z" fill="#3F3F3F"/>
-  <path class="segment" style="animation-delay:710ms" d="M88.81 121.49 A70 70 0 0 1 99.88 116.29 L106.30 135.24 A50 50 0 0 0 99.30 138.53 Z" fill="#484848"/>
-  <path class="segment" style="animation-delay:850ms" d="M103.19 115.16 A70 70 0 0 1 122.25 112.02 L122.25 132.03 A50 50 0 0 0 109.61 134.11 Z" fill="#919191"/>
+  <path class="segment" style="animation-delay:150ms" d="M125.75 112.02 A70 70 0 1 1 99.13 247.43 L106.70 228.91 A50 50 0 1 0 125.75 132.03 Z" fill="#1A1A1A"/>
+  <path class="segment" style="animation-delay:290ms" d="M95.89 246.11 A70 70 0 0 1 54.53 173.36 L74.32 176.33 A50 50 0 0 0 103.47 227.59 Z" fill="#252525"/>
+  <path class="segment" style="animation-delay:430ms" d="M55.05 169.90 A70 70 0 0 1 70.10 137.34 L85.18 150.49 A50 50 0 0 0 74.84 172.87 Z" fill="#313131"/>
+  <path class="segment" style="animation-delay:570ms" d="M72.39 134.70 A70 70 0 0 1 85.82 123.33 L96.31 140.37 A50 50 0 0 0 87.48 147.85 Z" fill="#3F3F3F"/>
+  <path class="segment" style="animation-delay:710ms" d="M88.80 121.50 A70 70 0 0 1 99.84 116.30 L106.28 135.25 A50 50 0 0 0 99.29 138.53 Z" fill="#484848"/>
+  <path class="segment" style="animation-delay:850ms" d="M103.16 115.18 A70 70 0 0 1 122.25 112.02 L122.25 132.03 A50 50 0 0 0 109.59 134.12 Z" fill="#919191"/>
   <text class="pop" style="animation-delay:1200ms" x="124" y="188" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="url(#num)">56%</text>
   <text class="fade" style="animation-delay:1300ms" x="124" y="206" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" fill="#595959">TypeScript</text>
   <g class="rise" style="animation-delay:200ms">
     <rect class="swatch" x="240" y="124" width="11" height="11" rx="3" fill="#1A1A1A"/>
-    <text x="259" y="134" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#313131">TypeScript <tspan fill="#595959">56.3%</tspan></text>
+    <text x="259" y="134" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#313131">TypeScript <tspan fill="#595959">56.2%</tspan></text>
   </g>
   <g class="rise" style="animation-delay:290ms">
     <rect class="swatch" x="240" y="158" width="11" height="11" rx="3" fill="#252525"/>
@@ -79,11 +79,11 @@
   </g>
   <g class="rise" style="animation-delay:380ms">
     <rect class="swatch" x="240" y="192" width="11" height="11" rx="3" fill="#313131"/>
-    <text x="259" y="202" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#313131">Python <tspan fill="#595959">9.1%</tspan></text>
+    <text x="259" y="202" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#313131">Python <tspan fill="#595959">9.0%</tspan></text>
   </g>
   <g class="rise" style="animation-delay:470ms">
     <rect class="swatch" x="240" y="226" width="11" height="11" rx="3" fill="#3F3F3F"/>
-    <text x="259" y="236" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#313131">HTML <tspan fill="#595959">4.7%</tspan></text>
+    <text x="259" y="236" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" fill="#313131">HTML <tspan fill="#595959">4.8%</tspan></text>
   </g>
   <g class="rise" style="animation-delay:560ms">
     <rect class="swatch" x="408" y="124" width="11" height="11" rx="3" fill="#484848"/>
